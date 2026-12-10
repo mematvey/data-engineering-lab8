@@ -1,0 +1,9 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task8> C:\hw8\.venv\Scripts\python.exe src\summary.py gold_hw3
+таблица: ('gold', 'salary_by_stack')
+версия hw3: строк 92 004, с медианой 165
+            стеков  медиан
+stack_size                
+1             1175      38
+2            14646      83
+3            76183      44
+

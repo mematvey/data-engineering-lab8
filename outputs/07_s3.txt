@@ -1,0 +1,40 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task8> C:\hw8\.venv\Scripts\python.exe src\confirm.py
+бакет: hw8-lake
+endpoint: http://localhost:9100
+объектов: 75, объём: 183.4 МБ
+
+объекты по префиксам:
+префикс | объектов | объём
+warehouse/bronze | 49 | 181.1 МБ
+warehouse/gold | 12 | 2.0 МБ
+warehouse/silver | 14 | 231.9 КБ
+
+таблица gold: s3://hw8-lake/warehouse/gold/salary_by_stack
+текущий снапшот: 7131621297293306142
+
+снапшоты:
+snapshot_id | parent_id | операция
+2616343163085427760 | - | append
+4214369613488137448 | 2616343163085427760 | delete
+7131621297293306142 | 4214369613488137448 | append
+
+ссылки:
+main: 7131621297293306142 (branch)
+hw3: 2616343163085427760 (tag)
+
+версии витрины:
+hw3: строк 92 004, с медианой 165, снапшот 2616343163085427760
+min10: строк 92 004, с медианой 926, снапшот 7131621297293306142
+
+верх витрины min10:
+ stack_size                      stack_key  vacancies  salary_vacancies  median_salary
+          1                        android       1210               474       160000.0
+          1                         kotlin       1379               434       200000.0
+          1                            git        906               423       150000.0
+          2               android | kotlin        805               266       183960.0
+          2                  java | kotlin        747               240       183960.0
+          2                  android | git        376               181       140000.0
+          3        android | java | kotlin        376               140       170000.0
+          3 android | android sdk | kotlin        393               137       180000.0
+          3         android | git | kotlin        237               101       150000.0
+

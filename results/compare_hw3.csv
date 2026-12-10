@@ -1,0 +1,31 @@
+stack_size,stack_key,skills,vacancies,salary_vacancies,median_salary,threshold,median_available,hw3_vacancies,hw3_median,mapreduce_vacancies,размер,место,разница медиан
+1,android,['android'],1210,474,160000.0,30,True,474,160000.0,1210,одиночные,1,0.0
+1,kotlin,['kotlin'],1379,434,200000.0,30,True,434,200000.0,1379,одиночные,2,0.0
+1,git,['git'],906,423,150000.0,30,True,423,150000.0,906,одиночные,3,0.0
+1,ios,['ios'],934,364,150000.0,30,True,364,150000.0,934,одиночные,4,0.0
+1,java,['java'],888,297,175000.0,30,True,297,175000.0,888,одиночные,5,0.0
+1,flutter,['flutter'],449,218,135000.0,30,True,218,135000.0,449,одиночные,6,0.0
+1,swift,['swift'],739,216,174000.0,30,True,216,174000.0,739,одиночные,7,0.0
+1,android sdk,['android sdk'],613,210,170000.0,30,True,210,170000.0,613,одиночные,8,0.0
+1,dart,['dart'],302,152,135000.0,30,True,152,135000.0,302,одиночные,9,0.0
+1,ооп,['ооп'],326,147,150000.0,30,True,147,150000.0,326,одиночные,10,0.0
+2,android | kotlin,['android' 'kotlin'],805,266,183960.0,30,True,266,183960.0,805,пары,1,0.0
+2,java | kotlin,['java' 'kotlin'],747,240,183960.0,30,True,240,183960.0,747,пары,2,0.0
+2,android | git,['android' 'git'],376,181,140000.0,30,True,181,140000.0,376,пары,3,0.0
+2,android | java,['android' 'java'],430,168,160000.0,30,True,168,160000.0,430,пары,4,0.0
+2,android sdk | kotlin,['android sdk' 'kotlin'],517,166,180000.0,30,True,166,180000.0,517,пары,5,0.0
+2,android | android sdk,['android' 'android sdk'],460,166,180000.0,30,True,166,180000.0,460,пары,6,0.0
+2,ios | swift,['ios' 'swift'],580,166,172000.0,30,True,166,172000.0,580,пары,7,0.0
+2,android | ios,['android' 'ios'],299,163,130000.0,30,True,163,130000.0,299,пары,8,0.0
+2,git | ios,['git' 'ios'],288,156,150000.0,30,True,156,150000.0,288,пары,9,0.0
+2,git | kotlin,['git' 'kotlin'],359,154,154425.0,30,True,154,154425.0,359,пары,10,0.0
+3,android | java | kotlin,['android' 'java' 'kotlin'],376,140,170000.0,30,True,140,170000.0,376,тройки,1,0.0
+3,android | android sdk | kotlin,['android' 'android sdk' 'kotlin'],393,137,180000.0,30,True,137,180000.0,393,тройки,2,0.0
+3,android | git | kotlin,['android' 'git' 'kotlin'],237,101,150000.0,30,True,101,150000.0,237,тройки,3,0.0
+3,android | flutter | ios,['android' 'flutter' 'ios'],163,95,135000.0,30,True,95,135000.0,163,тройки,4,0.0
+3,git | java | kotlin,['git' 'java' 'kotlin'],210,95,150000.0,30,True,95,150000.0,210,тройки,5,0.0
+3,android | android sdk | java,['android' 'android sdk' 'java'],254,94,165000.0,30,True,94,165000.0,254,тройки,6,0.0
+3,android sdk | java | kotlin,['android sdk' 'java' 'kotlin'],290,88,150000.0,30,True,88,150000.0,290,тройки,7,0.0
+3,android | git | java,['android' 'git' 'java'],154,81,150000.0,30,True,81,150000.0,154,тройки,8,0.0
+3,git | ios | swift,['git' 'ios' 'swift'],164,80,160000.0,30,True,80,160000.0,164,тройки,9,0.0
+3,android | dart | flutter,['android' 'dart' 'flutter'],127,73,135000.0,30,True,73,135000.0,127,тройки,10,0.0

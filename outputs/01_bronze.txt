@@ -1,0 +1,10 @@
+PS C:\Users\memel\Desktop\Материалы, лабы\5 семестр\Инженерия Данных\task8> C:\hw8\.venv\Scripts\python.exe src\summary.py bronze
+таблица: ('bronze', 'vacancies')
+расположение: s3://hw8-lake/warehouse/bronze/vacancies
+строк: 229 388
+колонок: 23
+файлов данных: 12
+снапшотов: 12
+колонки:
+source string, vacancy_id string, status string, snapshot_date string, published_at string, area string, employer_id string, employer_inn string, employer_ogrn string, employer_name string, name string, role string, sphere string, salary_from string, salary_to string, currency string, gross string, experience string, schedule string, employment string, key_skills string, description string, url string
+
